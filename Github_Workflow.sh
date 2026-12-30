@@ -1,5 +1,6 @@
 #!/bin/bash
 username=$(git config user.name)
+echo "Script Name: $0"
 echo "The user is, $username!"
 echo "Your code is ready for pushing..."
 echo "Enter Commit message:"
