@@ -5,7 +5,7 @@ echo "Your code is ready for pushing..."
 echo "Enter Commit message:"
 read message
 word_count=$(echo "$message" | wc -w)
-if [ "$word_count" -le 2 ]
+if [ "$word_count" -lt 2 ]
 then
     echo "Add a meaningful commit message."
     exit 1
