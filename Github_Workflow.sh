@@ -24,7 +24,8 @@ if [ $? -ne 0 ]; then
     echo "Git commit failed."
     exit 1
 fi
-
+#status=$(git status)
+#echo "the status, $status"
 git push origin main
 if [ $? -ne 0 ]; then
     echo "Git push failed."
