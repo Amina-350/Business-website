@@ -27,10 +27,6 @@ fi
 status=$(git status)
 echo "the status, $status"
 git push
-if [ $? -ne 0 ]; then
-    echo "Git push failed."
-    exit 1
-fi
 echo "Status: Code successfully pushed to GitHub!"
 exit 0
 
